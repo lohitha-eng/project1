@@ -1,0 +1,106 @@
+Size,Data Type,Algorithm,Time (s),Status
+1000,random,Bubble Sort,0.03055369993671775,Measured
+1000,random,Insertion Sort,0.012231200002133846,Measured
+1000,random,Merge Sort,0.001860199961811304,Measured
+1000,random,Quick Sort,0.0011432000901550055,Measured
+1000,random,Heap Sort,0.0015514998231083155,Measured
+1000,sorted,Bubble Sort,3.329990431666374e-05,Measured
+1000,sorted,Insertion Sort,6.059999577701092e-05,Measured
+1000,sorted,Merge Sort,0.0009626999963074923,Measured
+1000,sorted,Quick Sort,0.0005707000382244587,Measured
+1000,sorted,Heap Sort,0.0016088997945189476,Measured
+1000,reversed,Bubble Sort,0.03835769998840988,Measured
+1000,reversed,Insertion Sort,0.024983400013297796,Measured
+1000,reversed,Merge Sort,0.0016656001098453999,Measured
+1000,reversed,Quick Sort,0.0005894000642001629,Measured
+1000,reversed,Heap Sort,0.0014146999455988407,Measured
+5000,random,Bubble Sort,0.7677176001016051,Measured
+5000,random,Insertion Sort,0.31827040016651154,Measured
+5000,random,Merge Sort,0.007577000185847282,Measured
+5000,random,Quick Sort,0.0071097000036388636,Measured
+5000,random,Heap Sort,0.010259100003167987,Measured
+5000,sorted,Bubble Sort,0.00042910012416541576,Measured
+5000,sorted,Insertion Sort,0.0005343998782336712,Measured
+5000,sorted,Merge Sort,0.005851499969139695,Measured
+5000,sorted,Quick Sort,0.0035695999395102262,Measured
+5000,sorted,Heap Sort,0.011531800031661987,Measured
+5000,reversed,Bubble Sort,1.0263823999557644,Measured
+5000,reversed,Insertion Sort,0.6309636998921633,Measured
+5000,reversed,Merge Sort,0.008314299862831831,Measured
+5000,reversed,Quick Sort,0.005113600054755807,Measured
+5000,reversed,Heap Sort,0.012468500062823296,Measured
+10000,random,Bubble Sort,3.175773600116372,Measured
+10000,random,Insertion Sort,1.2677776999771595,Measured
+10000,random,Merge Sort,0.014964899979531765,Measured
+10000,random,Quick Sort,0.014241399941965938,Measured
+10000,random,Heap Sort,0.022026299964636564,Measured
+10000,sorted,Bubble Sort,0.00038499990478157997,Measured
+10000,sorted,Insertion Sort,0.0007363997865468264,Measured
+10000,sorted,Merge Sort,0.01287960004992783,Measured
+10000,sorted,Quick Sort,0.004412599839270115,Measured
+10000,sorted,Heap Sort,0.02374570001848042,Measured
+10000,reversed,Bubble Sort,4.037796200020239,Measured
+10000,reversed,Insertion Sort,2.8733001998625696,Measured
+10000,reversed,Merge Sort,0.015081800054758787,Measured
+10000,reversed,Quick Sort,0.005522700026631355,Measured
+10000,reversed,Heap Sort,0.02314590010792017,Measured
+50000,random,Bubble Sort,,Skipped above 10000 for runtime safety
+50000,random,Insertion Sort,,Skipped above 10000 for runtime safety
+50000,random,Merge Sort,0.09622410009615123,Measured
+50000,random,Quick Sort,0.0463068000972271,Measured
+50000,random,Heap Sort,0.15015730005688965,Measured
+50000,sorted,Bubble Sort,0.0022984000388532877,Measured
+50000,sorted,Insertion Sort,0.004106100182980299,Measured
+50000,sorted,Merge Sort,0.07221479993313551,Measured
+50000,sorted,Quick Sort,0.02438740013167262,Measured
+50000,sorted,Heap Sort,0.13445010012947023,Measured
+50000,reversed,Bubble Sort,,Skipped above 10000 for runtime safety
+50000,reversed,Insertion Sort,,Skipped above 10000 for runtime safety
+50000,reversed,Merge Sort,0.0780861999373883,Measured
+50000,reversed,Quick Sort,0.02744929981417954,Measured
+50000,reversed,Heap Sort,0.1344198000151664,Measured
+100000,random,Bubble Sort,,Skipped above 10000 for runtime safety
+100000,random,Insertion Sort,,Skipped above 10000 for runtime safety
+100000,random,Merge Sort,0.45421400014311075,Measured
+100000,random,Quick Sort,0.18960279994644225,Measured
+100000,random,Heap Sort,0.7335346001200378,Measured
+100000,sorted,Bubble Sort,0.010227799881249666,Measured
+100000,sorted,Insertion Sort,0.022911200067028403,Measured
+100000,sorted,Merge Sort,0.3179462000261992,Measured
+100000,sorted,Quick Sort,0.09059260017238557,Measured
+100000,sorted,Heap Sort,0.5403177998960018,Measured
+100000,reversed,Bubble Sort,,Skipped above 10000 for runtime safety
+100000,reversed,Insertion Sort,,Skipped above 10000 for runtime safety
+100000,reversed,Merge Sort,0.301551999989897,Measured
+100000,reversed,Quick Sort,0.1108538000844419,Measured
+100000,reversed,Heap Sort,0.4850200000219047,Measured
+500000,random,Bubble Sort,,Skipped above 10000 for runtime safety
+500000,random,Insertion Sort,,Skipped above 10000 for runtime safety
+500000,random,Merge Sort,1.9158831001259387,Measured
+500000,random,Quick Sort,1.1230996998492628,Measured
+500000,random,Heap Sort,3.517265999922529,Measured
+500000,sorted,Bubble Sort,0.035101500106975436,Measured
+500000,sorted,Insertion Sort,0.06020059995353222,Measured
+500000,sorted,Merge Sort,1.5761724999174476,Measured
+500000,sorted,Quick Sort,0.47700940002687275,Measured
+500000,sorted,Heap Sort,2.7235357998870313,Measured
+500000,reversed,Bubble Sort,,Skipped above 10000 for runtime safety
+500000,reversed,Insertion Sort,,Skipped above 10000 for runtime safety
+500000,reversed,Merge Sort,0.8930639000609517,Measured
+500000,reversed,Quick Sort,0.2978057998698205,Measured
+500000,reversed,Heap Sort,1.5726596000604331,Measured
+1000000,random,Bubble Sort,,Skipped above 10000 for runtime safety
+1000000,random,Insertion Sort,,Skipped above 10000 for runtime safety
+1000000,random,Merge Sort,2.4613202998880297,Measured
+1000000,random,Quick Sort,1.3457063999958336,Measured
+1000000,random,Heap Sort,4.958294100128114,Measured
+1000000,sorted,Bubble Sort,0.03770970017649233,Measured
+1000000,sorted,Insertion Sort,0.0705411999952048,Measured
+1000000,sorted,Merge Sort,2.3320595999248326,Measured
+1000000,sorted,Quick Sort,1.0055813998915255,Measured
+1000000,sorted,Heap Sort,6.018179600127041,Measured
+1000000,reversed,Bubble Sort,,Skipped above 10000 for runtime safety
+1000000,reversed,Insertion Sort,,Skipped above 10000 for runtime safety
+1000000,reversed,Merge Sort,3.091476700035855,Measured
+1000000,reversed,Quick Sort,1.0391392998863012,Measured
+1000000,reversed,Heap Sort,5.949734499910846,Measured

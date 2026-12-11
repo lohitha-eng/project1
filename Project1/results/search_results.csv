@@ -1,0 +1,15 @@
+Size,Algorithm,Target Position,Time (s)
+1000,Linear Search,Last element,4.659988917410374e-05
+1000,Binary Search,Last element,7.3998235166072845e-06
+5000,Linear Search,Last element,0.0002172000240534544
+5000,Binary Search,Last element,8.300179615616798e-06
+10000,Linear Search,Last element,0.0004680999554693699
+10000,Binary Search,Last element,1.109996810555458e-05
+50000,Linear Search,Last element,0.002218900015577674
+50000,Binary Search,Last element,8.299946784973145e-06
+100000,Linear Search,Last element,0.005406399955973029
+100000,Binary Search,Last element,1.0599847882986069e-05
+500000,Linear Search,Last element,0.02512370003387332
+500000,Binary Search,Last element,1.9900035113096237e-05
+1000000,Linear Search,Last element,0.05145470006391406
+1000000,Binary Search,Last element,2.0300038158893585e-05
